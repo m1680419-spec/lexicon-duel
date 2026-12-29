@@ -1,9 +1,5 @@
-LEXICON DUEL V27 — GLB 素材整合版
-
-解壓縮後請完整上傳 index.html 與 assets 資料夾至 GitHub Pages 同一層。
-本機測試：在解壓縮的資料夾開啟終端機，輸入 python -m http.server 8000，再以 Chrome 開啟 http://localhost:8000 。
-勿直接雙擊 HTML 測試 GLB：瀏覽器可能限制 file:// 讀取。需要網路載入 Three.js CDN。
-模型按鈕可切換程序生成模型；沒有對應素材的卡片保留原本模型。載入錯誤時亦保留原模型。
-GLB 檔案沒有骨架與動畫，因此只支援整體動作，原有戰鬥光效與音效仍使用 V26 系統。
-城堡與魔法樹為場景裝飾，不是完整場景。
-素材授權：檔案本身沒有提供可核驗的授權聲明。正式販售前請保存原下載頁面、作者資訊及授權條款；本包不另行授予素材商業使用權。
+LEXICON DUEL V28 — 原生動畫版
+部署：將本資料夾內 index.html、assets 整個資料夾上傳到原 GitHub Pages main 根目錄；保留授權記錄。不要上傳原始素材包 ZIP。
+模型按鈕：原生動畫 / Bestiary 混合 / 高精細靜態 / 程序生成。13 種普通及特殊怪獸原生動畫配對；三神維持原靜態 GLB。Bestiary Imp、Puglin 具骨架但無內建動畫，混合模式使用整體動作。角色外觀為近似替代，不更動數值。
+Ultimate Monsters: Quaternius, CC0, https://quaternius.com/packs/ultimatemonsters.html 。本包從內嵌 glTF 轉 GLB。Bestiary: Quaternius Asset License v1.0，見 BESTIARY_LICENSE.txt；允許整合進遊戲商用，不得獨立再散布素材；公開原始碼倉庫請先確認授權適用性，正式發布建議私有原始碼。原 V27 Mint 素材授權尚待確認。
+本機：python -m http.server 8000，瀏覽 http://localhost:8000 。需要網路載入 Three.js CDN。

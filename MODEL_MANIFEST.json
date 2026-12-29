@@ -1,0 +1,191 @@
+{
+  "烈焰巨龍": {
+    "file": "animated/flying-Dragon_Evolved",
+    "clips": [
+      "Death",
+      "Fast_Flying",
+      "Flying_Idle",
+      "Headbutt",
+      "HitReact",
+      "No",
+      "Punch",
+      "Yes"
+    ]
+  },
+  "星辰魔導士": {
+    "file": "animated/blob-Wizard",
+    "clips": [
+      "Bite_Front",
+      "Dance",
+      "Death",
+      "HitRecieve",
+      "Idle",
+      "Jump",
+      "No",
+      "Walk",
+      "Yes"
+    ]
+  },
+  "雷霆戰鷹": {
+    "file": "animated/flying-Hywirl",
+    "clips": [
+      "Death",
+      "Fast_Flying",
+      "Flying_Idle",
+      "Headbutt",
+      "HitReact",
+      "No",
+      "Punch",
+      "Yes"
+    ]
+  },
+  "深海守護者": {
+    "file": "animated/flying-Squidle",
+    "clips": [
+      "Death",
+      "Fast_Flying",
+      "Flying_Idle",
+      "Headbutt",
+      "HitReact",
+      "No",
+      "Punch",
+      "Yes"
+    ]
+  },
+  "月影狼王": {
+    "file": "animated/blob-Dog",
+    "clips": [
+      "Bite_Front",
+      "Dance",
+      "Death",
+      "HitRecieve",
+      "Idle",
+      "Jump",
+      "No",
+      "Walk",
+      "Yes"
+    ]
+  },
+  "熔岩巨像": {
+    "file": "animated/big-BlueDemon",
+    "clips": [
+      "Death",
+      "Duck",
+      "HitReact",
+      "Idle",
+      "Jump",
+      "Jump_Idle",
+      "Jump_Land",
+      "No",
+      "Punch",
+      "Run",
+      "Walk",
+      "Wave",
+      "Weapon",
+      "Yes"
+    ]
+  },
+  "聖光獅王": {
+    "file": "animated/flying-Alpaking_Evolved",
+    "clips": [
+      "Death",
+      "Fast_Flying",
+      "Flying_Idle",
+      "Headbutt",
+      "HitReact",
+      "No",
+      "Punch",
+      "Yes"
+    ]
+  },
+  "冰晶鳳凰": {
+    "file": "animated/flying-Dragon",
+    "clips": [
+      "Death",
+      "Fast_Flying",
+      "Flying_Idle",
+      "Headbutt",
+      "HitReact",
+      "No",
+      "Punch",
+      "Yes"
+    ]
+  },
+  "幽冥騎士": {
+    "file": "animated/big-Orc_Skull",
+    "clips": [
+      "Death",
+      "Duck",
+      "HitReact",
+      "Idle",
+      "Jump",
+      "Jump_Idle",
+      "Jump_Land",
+      "No",
+      "Punch",
+      "Run",
+      "Walk",
+      "Wave",
+      "Weapon",
+      "Yes"
+    ]
+  },
+  "森林精靈": {
+    "file": "animated/flying-Tribal",
+    "clips": [
+      "Death",
+      "Fast_Flying",
+      "Flying_Idle",
+      "Headbutt",
+      "HitReact",
+      "No",
+      "Punch",
+      "Yes"
+    ]
+  },
+  "人造人": {
+    "file": "animated/flying-Goleling_Evolved",
+    "clips": [
+      "Death",
+      "Fast_Flying",
+      "Flying_Idle",
+      "Headbutt",
+      "HitReact",
+      "No",
+      "Punch",
+      "Yes"
+    ]
+  },
+  "食人蟲": {
+    "file": "animated/flying-Armabee_Evolved",
+    "clips": [
+      "Death",
+      "Fast_Flying",
+      "Flying_Idle",
+      "Headbutt",
+      "HitReact",
+      "No",
+      "Punch",
+      "Yes"
+    ]
+  },
+  "硬幣使者": {
+    "file": "animated/big-Ninja",
+    "clips": [
+      "Death",
+      "Duck",
+      "HitReact",
+      "Idle",
+      "Jump",
+      "Jump_Idle",
+      "Jump_Land",
+      "No",
+      "Punch",
+      "Run",
+      "Walk",
+      "Wave",
+      "Weapon",
+      "Yes"
+    ]
+  }
+}
